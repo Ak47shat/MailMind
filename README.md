@@ -38,11 +38,10 @@ It rewrites templates, scores spam risk, sends test batches, checks inbox placem
 6. **Agents** → LangGraph (Template Optimizer + Deliverability Fixer)  
 7. **Dashboard** → Streamlit UI  
 
----
 
 ## 🛠️ Getting Started
 
-```bash
+```
 # Clone the repo
 git clone https://github.com/yourusername/mailmind
 
@@ -51,6 +50,7 @@ docker-compose up
 
 # Run Streamlit dashboard
 streamlit run dashboard.py
+```
 
 ## 📊 Demo Campaign
 
